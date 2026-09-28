@@ -1,3 +1,6 @@
+https://wengwanjiang.github.io/BiMoGen-Page/
+
+
 # BiMoGen · NeurIPS 2026
 
 去匿名后的论文项目页面。入口为 `index.html`，部署时请保留同目录下的 `static/` 和 `.nojekyll`。
