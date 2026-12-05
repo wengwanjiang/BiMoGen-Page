@@ -306,6 +306,48 @@
       color: #242832;
       font-size: 16px;
     }
+    .poster-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px 20px;
+      margin-bottom: 18px;
+    }
+    .poster-header h2 {
+      margin: 0;
+    }
+    .poster-header .button {
+      border-color: #d8b3be;
+      background: #fcf4f6;
+      color: var(--accent);
+    }
+    .poster-header .button:hover {
+      border-color: var(--accent);
+      text-decoration: none;
+    }
+    .poster-preview {
+      display: block;
+      padding: clamp(6px, 1.4vw, 16px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--subtle);
+      cursor: zoom-in;
+    }
+    .poster-preview:hover {
+      border-color: var(--accent);
+    }
+    .poster-preview:focus-visible,
+    .poster-header .button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+    .poster-preview img {
+      display: block;
+      width: 100%;
+      height: auto;
+      box-shadow: 0 2px 8px rgba(22, 24, 29, 0.12);
+    }
     .figure {
       margin: 18px 0 0;
       border: 1px solid var(--line);
@@ -529,6 +571,7 @@
       <div class="brand">BiMoGen</div>
       <div class="navlinks">
         <a href="#abstract">Abstract</a>
+        <a href="#poster">Poster</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
         <a href="#videos">Videos</a>
@@ -615,6 +658,19 @@
         both tasks, validating the effectiveness of the proposed two-stage training and self-correction
         designs.
       </p>
+    </section>
+
+    <section id="poster" aria-labelledby="poster-title">
+      <div class="poster-header">
+        <h2 id="poster-title">Poster</h2>
+        <a class="button" href="static/images/bomogen-poster.pdf" target="_blank" rel="noopener" aria-label="Open the poster PDF in a new tab">
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+          Open PDF
+        </a>
+      </div>
+      <a class="poster-preview" href="static/images/bomogen-poster.pdf" target="_blank" rel="noopener" aria-label="View the BiMoGen poster PDF in a new tab">
+        <img src="static/images/bimogen-poster.png" width="5120" height="2770" loading="lazy" decoding="async" alt="BiMoGen NeurIPS 2026 research poster">
+      </a>
     </section>
 
     <section id="method">
